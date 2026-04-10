@@ -21,26 +21,26 @@ export default function StudentsScreen() {
         </Text>
 
         <TouchableOpacity style={styles.button}>
-          <Text style={styles.buttonText}>HIRE HIM</Text>
+          <Text style={styles.buttontext}>HIRE HIM</Text>
         </TouchableOpacity>
       </View>
 
    
-      <View style={styles.projectsHeader}>
-        <Text style={styles.projectsTitle}>PROJECTS</Text>
+      <View style={styles.projectsheader}>
+        <Text style={styles.projectstitle}>PROJECTS</Text>
         <TouchableOpacity>
-          <Text style={styles.viewAll}>View All</Text>
+          <Text style={styles.viewall}>View All</Text>
         </TouchableOpacity>
       </View>
 
-      <View style={styles.projectsContainer}>
+      <View style={styles.projectscontainer}>
         <Image
           source={require('../../assets/images/project-1.png')}
-          style={styles.projectImage}
+          style={styles.projectimage}
         />
         <Image
           source={require('../../assets/images/project-2.png')}
-          style={styles.projectImage}
+          style={styles.projectimage}
         />
       </View>
 
@@ -106,12 +106,12 @@ const styles = StyleSheet.create({
     marginTop: 10,
   },
 
-  buttonText: {
+  buttontext: {
     color: '#fff',
     fontWeight: 'bold',
   },
 
-  projectsHeader: {
+  projectsheader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     marginHorizontal: 20,
@@ -119,22 +119,22 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
 
-  projectsTitle: {
+  projectstitle: {
     fontWeight: 'bold',
   },
 
-  viewAll: {
+  viewall: {
     color: '#FFC107',
     fontSize: 12,
   },
 
-  projectsContainer: {
+  projectscontainer: {
     flexDirection: 'row',
     justifyContent: 'space-around',
     marginTop: 10,
   },
 
-  projectImage: {
+  projectimage: {
     width: 150,
     height: 100,
     borderRadius: 10,
